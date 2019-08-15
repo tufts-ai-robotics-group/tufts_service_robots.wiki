@@ -1,5 +1,3 @@
-## Setup
-
 To create a new udev rule:  
 `cd  /etc/udev/rules.d/`
 
