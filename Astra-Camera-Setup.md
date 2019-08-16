@@ -23,5 +23,18 @@ Restart the udev system service:
 
 Then unplug and replug the camera in.
 
+To run the camera (make sure you have `roscore` running):  
+`roslaunch astra_launch astra.launch`  
+
+Next, open rviz and change the "Fixed Frame" component under "Displays" to "camera_link"
+
+## Recording and Running a Rosbag with Point Cloud  
+First, make sure you have the camera running in rviz (see previous steps).  
+Next, to record a rosbag, run the following command, replacing `NAME` with the desired name for the rosbag file. This will save the file to wherever you are running the command.  
+`rosbag record -O NAME /tf /camera/depth_registered/points`  
+To run the rosbag, execute the following command:  
+`rosbag play point_cloud_tf3.bag --loop`  
+You will see the playback running in rviz.
+
 ## Source:  
 http://wiki.ros.org/astra_camera
