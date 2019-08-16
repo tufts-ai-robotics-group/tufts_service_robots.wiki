@@ -33,7 +33,7 @@ First, make sure you have the camera running in rviz (see previous steps).
 Next, to record a rosbag, run the following command, replacing `NAME` with the desired name for the rosbag file. This will save the file to wherever you are running the command.  
 `rosbag record -O NAME /tf /camera/depth_registered/points`  
 To run the rosbag, execute the following command:  
-`rosbag play point_cloud_tf3.bag --loop`  
+`rosbag play NAME --loop`  
 You will see the playback running in rviz.
 
 ## Source:  
